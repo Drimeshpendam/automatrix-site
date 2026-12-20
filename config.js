@@ -4,6 +4,7 @@ window.SITE_CONFIG = {
   taglineName: "AI Automation Testing",
   domain: "drimeshpendam.github.io/automatrix-site",
   email: "drimeshpendam4@gmail.com", // form submissions go here (never displayed)
+  clickupEmail: "",                  // ClickUp "Email to List" address of Leads Pipeline: every form lead becomes a task
   bookingUrl: "",                    // paste Cal.com / Calendly link to show a "Book a call" button
   location: "Pune, India · Working worldwide",
   linkedin: "https://www.linkedin.com/company/110665760/",

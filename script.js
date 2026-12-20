@@ -61,6 +61,7 @@ document.addEventListener("DOMContentLoaded", () => {
       payload._replyto = fd.get("email");
       payload._template = "table";
       payload._captcha = "false";
+      if (c.clickupEmail) payload._cc = c.clickupEmail;
       const res = await fetch(`https://formsubmit.co/ajax/${c.email}`, {
         method: "POST",
         headers: { "Content-Type": "application/json", Accept: "application/json" },

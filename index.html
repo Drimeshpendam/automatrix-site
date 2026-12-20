@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AutoMatrix — AI Automation Testing Agency</title>
+  <meta name="description" content="AutoMatrix is an AI-powered automation agency. Test automation frameworks, AI workflows, internal tools, CI/CD — delivered end to end with fixed pricing." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#top" class="logo">Auto <span>Matrix</span></a>
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#work">Work</a>
+        <a href="#process">Process</a>
+        <a href="#engagement">Engagement</a>
+        <a class="btn btn-primary btn-sm nav-cta" href="#contact">Get a Quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="top" class="hero">
+    <div class="hero-glow"></div>
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <div class="ai-pill">Powered by the AutoMatrix AI Framework</div>
+        <p class="eyebrow">Outsourced QA &amp; Testing Agency</p>
+        <h1 id="hero-title"></h1>
+        <p class="hero-sub" id="hero-sub"></p>
+        <div class="hero-cta">
+          <a href="#contact" class="btn btn-primary">Request a Free Quote</a>
+          <a href="#work" class="btn btn-ghost">See Our Work</a>
+        </div>
+        <div class="trust-bar">
+          <span>AI-Powered Delivery</span><i>·</i><span>Fixed-Price Projects</span><i>·</i>
+          <span>Enterprise-Grade Quality</span><i>·</i><span>Fast Turnaround</span><i>·</i>
+          <span>Proven Delivery Framework</span>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="dash">
+          <div class="dash-bar">
+            <span class="dot dot-r"></span><span class="dot dot-y"></span><span class="dot dot-g"></span>
+            <span class="dash-title">automatrix · regression-run #2481</span>
+          </div>
+          <div class="dash-body">
+            <div class="dash-tests">
+              <div class="t-row"><span class="t-name">checkout_flow.spec.ts</span><span class="t-status t-pass">Passed</span></div>
+              <div class="t-row"><span class="t-name">api_contracts.spec.ts</span><span class="t-status t-run">Running</span></div>
+              <div class="t-row"><span class="t-name">auth_regression.spec.ts</span><span class="t-status t-pass">Passed</span></div>
+              <div class="t-row"><span class="t-name">dashboard_e2e.spec.ts</span><span class="t-status t-pass">Passed</span></div>
+              <div class="t-row"><span class="t-name">payment_webhooks.spec.ts</span><span class="t-status t-queue">Queued</span></div>
+            </div>
+            <div class="dash-side">
+              <div class="dash-stat"><span class="num" id="stat-tests">1,240</span><span>tests today</span></div>
+              <div class="dash-stat"><span class="num" id="stat-rate">98.6%</span><span>pass rate</span></div>
+              <div class="dash-bars">
+                <span style="--h:40%"></span><span style="--h:65%"></span><span style="--h:50%"></span><span style="--h:80%"></span><span style="--h:60%"></span><span style="--h:95%"></span><span style="--h:72%"></span>
+              </div>
+            </div>
+          </div>
+          <div class="dash-foot"><span class="pulse-dot"></span><span id="dash-status">AI pipeline active — generating test cases from 14 Jira tickets…</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats">
+    <div class="container stats-grid" id="stats-grid"></div>
+  </section>
+
+  <section class="section agent-section">
+    <div class="container">
+      <div class="agent-head">
+        <div class="agent-avatar"><span>AI</span><i class="ring ring-1"></i><i class="ring ring-2"></i></div>
+        <div>
+          <p class="eyebrow">Our flagship offering · Now deploying to clients</p>
+          <h2>Your AI QA Agent — we ship it for you</h2>
+          <p class="section-sub" style="margin-bottom:0">We don't just consult — we build and deploy a custom AI agent inside your workflow. One click, and your entire QA pipeline runs itself.</p>
+        </div>
+      </div>
+
+      <div class="flow-caption" id="flow-caption">
+        <span class="pulse-dot"></span>
+        <span id="flow-status">Waiting for trigger…</span>
+      </div>
+
+      <div class="flow-grid" id="agent-flow">
+        <div class="flow-node" data-step="0"><span class="flow-num">1</span><div class="flow-icon">⚡</div><h4>One-Click Trigger</h4><p>Jira ticket or user story enters the pipeline</p></div>
+        <div class="flow-node" data-step="1"><span class="flow-num">2</span><div class="flow-icon">📝</div><h4>Writes Test Cases</h4><p>Structured cases generated from requirements</p></div>
+        <div class="flow-node" data-step="2"><span class="flow-num">3</span><div class="flow-icon">🧪</div><h4>Manual Testing</h4><p>Exploratory checks across browsers &amp; devices</p></div>
+        <div class="flow-node" data-step="3"><span class="flow-num">4</span><div class="flow-icon">🐛</div><h4>Logs Bugs</h4><p>Defects filed with steps, screenshots &amp; severity</p></div>
+        <div class="flow-node" data-step="4"><span class="flow-num">5</span><div class="flow-icon">⚙️</div><h4>Automates Cases</h4><p>Scripts generated for every repeatable test</p></div>
+        <div class="flow-node" data-step="5"><span class="flow-num">6</span><div class="flow-icon">🚀</div><h4>Runs Jenkins</h4><p>Pipeline triggered, results collected automatically</p></div>
+        <div class="flow-node" data-step="6"><span class="flow-num">7</span><div class="flow-icon">🗄️</div><h4>Test Database</h4><p>Cases saved, versioned &amp; searchable forever</p></div>
+        <div class="flow-node" data-step="7"><span class="flow-num">8</span><div class="flow-icon">🎫</div><h4>Jira Operations</h4><p>Transitions, comments &amp; ticket closure handled</p></div>
+        <div class="flow-node" data-step="8"><span class="flow-num">9</span><div class="flow-icon">📚</div><h4>Confluence Updates</h4><p>Documentation kept in sync automatically</p></div>
+        <div class="flow-node" data-step="9"><span class="flow-num">10</span><div class="flow-icon">📋</div><h4>Release Notes</h4><p>Drafted, reviewed &amp; ready for stakeholders</p></div>
+      </div>
+
+      <div class="agent-video">
+        <video src="assets/agent-promo.webm" autoplay muted loop playsinline controls></video>
+        <p class="video-caption">One click — your AI QA agent writes, tests, files bugs, runs CI, updates Jira, Confluence &amp; release notes.</p>
+      </div>
+
+      <div class="agent-learn">
+        <p><strong>And it learns.</strong> Every run makes your agent smarter — which tests matter, which flows are flaky, what your team actually cares about. Month 3, it knows your product better than a new hire ever could.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <p class="eyebrow">Sound familiar?</p>
+      <h2>The problems we eliminate</h2>
+      <div class="cards">
+        <article class="card">
+          <div class="card-icon">T</div>
+          <h3>Releases take weeks of manual testing</h3>
+          <p>Your team spends days on repetitive regression checks before every release — and still ships bugs. We automate it so releases take hours, not weeks.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">$</div>
+          <h3>QA hires are expensive and slow</h3>
+          <p>A senior SDET costs $80k+/year plus notice period. Our fixed-price projects and retainers give you the same capability for a fraction, starting this week.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">A</div>
+          <h3>Repetitive work eats your team's week</h3>
+          <p>Reports, data entry, ticket-to-test conversion, document processing — hours of human time AI and scripts can do in minutes. We build the automation.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="section section-alt">
+    <div class="container">
+      <p class="eyebrow">What we do</p>
+      <h2>Services</h2>
+      <p class="section-sub">Web apps to monoliths, microservices to AI products — every testing type under one roof, delivered by one team.</p>
+
+      <div class="service-group">
+        <h3 class="group-title">AI &amp; LLM Testing</h3>
+        <p class="group-sub">The newest frontier — and our deepest expertise.</p>
+        <div class="cards">
+          <article class="card card-feature">
+            <div class="card-icon">LLM</div>
+            <h3>AI / LLM System Testing</h3>
+            <p>Validate AI products for accuracy, hallucinations, bias, and prompt robustness. Custom eval frameworks, edge-case prompt libraries, and scoring systems built for non-deterministic outputs.</p>
+            <a class="card-cta" href="#contact">Get a quote →</a>
+          </article>
+          <article class="card">
+            <div class="card-icon">TC</div>
+            <h3>AI Test Case Generation</h3>
+            <p>Turn Jira tickets and user stories into structured test cases and automation scripts using agentic AI workflows — the same system we built at enterprise scale.</p>
+            <a class="card-cta" href="#contact">Get a quote →</a>
+          </article>
+          <article class="card card-feature">
+            <div class="card-icon">BOT</div>
+            <h3>AI QA Agent Deployment</h3>
+            <p>We build and deploy a custom AI agent inside your workflow — it writes test cases, runs checks, files bugs, automates scripts, triggers CI, and handles Jira/Confluence/release notes. One click, your QA runs itself.</p>
+            <a class="card-cta" href="#contact">Get a quote →</a>
+          </article>
+        </div>
+      </div>
+
+      <div class="service-group">
+        <h3 class="group-title">Every Architecture &amp; Platform</h3>
+        <p class="group-sub">Web, backend, microservices, monoliths, cloud, AI — we test whatever you ship.</p>
+        <div class="cards">
+          <article class="card">
+            <div class="card-icon">WEB</div>
+            <h3>Web &amp; Frontend Apps</h3>
+            <p>Cross-browser E2E testing of web applications — UI flows, forms, dashboards, checkout journeys — on desktop and mobile viewports.</p>
+            <a class="card-cta" href="#contact">Get a quote →</a>
+          </article>
+          <article class="card">
+            <div class="card-icon">SVC</div>
+            <h3>Microservices &amp; APIs</h3>
+            <p>Contract testing between services, API regression suites, message-queue validation, and integration checks across distributed systems.</p>
+            <a class="card-cta" href="#contact">Get a quote →</a>
+          </article>
+          <article class="card">
+            <div class="card-icon">MONO</div>
+            <h3>Monoliths &amp; Legacy Systems</h3>
+            <p>Testing for monolithic and legacy codebases — safe regression strategies, characterization tests, and modernization support without rewriting.</p>
+            <a class="card-cta" href="#contact">Get a quote →</a>
+          </article>
+          <article class="card">
+            <div class="card-icon">CLD</div>
+            <h3>Cloud &amp; Infrastructure</h3>
+            <p>Validation of cloud deployments, containerized apps, and infrastructure changes — catching environment-specific failures before release.</p>
+            <a class="card-cta" href="#contact">Get a quote →</a>
+          </article>
+          <article class="card">
+            <div class="card-icon">AI</div>
+            <h3>AI Products &amp; Features</h3>
+            <p>Quality assurance for AI-powered products — output validation, hallucination checks, prompt robustness, and non-deterministic behavior testing.</p>
+            <a class="card-cta" href="#contact">Get a quote →</a>
+          </article>
+        </div>
+      </div>
+
+      <div class="service-group">
+        <h3 class="group-title">Every Testing Type</h3>
+        <p class="group-sub">The full QA spectrum — manual to automated, functional to non-functional.</p>
+        <div class="cards">
+          <article class="card">
+            <div class="card-icon">MF</div>
+            <h3>Manual &amp; Functional Testing</h3>
+            <p>Thorough exploratory and scripted functional testing across browsers, devices, and user flows — the human-eye layer automation can't replace.</p>
+            <a class="card-cta" href="#contact">Get a quote →</a>
+          </article>
+          <article class="card">
+            <div class="card-icon">RG</div>
+            <h3>Regression &amp; E2E Testing</h3>
+            <p>End-to-end coverage of critical user journeys — checkout, onboarding, dashboards — so every release ships with confidence.</p>
+            <a class="card-cta" href="#contact">Get a quote →</a>
+          </article>
+          <article class="card">
+            <div class="card-icon">API</div>
+            <h3>API &amp; Integration Testing</h3>
+            <p>REST/GraphQL automation, schema &amp; contract validation, database assertions, and third-party integration checks.</p>
+            <a class="card-cta" href="#contact">Get a quote →</a>
+          </article>
+          <article class="card">
+            <div class="card-icon">PF</div>
+            <h3>Performance &amp; Load Testing</h3>
+            <p>Load and stress testing that catches bottlenecks before your users do — response times, throughput, and breaking points measured.</p>
+            <a class="card-cta" href="#contact">Get a quote →</a>
+          </article>
+          <article class="card">
+            <div class="card-icon">SEC</div>
+            <h3>Security &amp; Penetration Testing</h3>
+            <p>OWASP Top 10 checks, auth/authz flaws, injection &amp; exposure scanning, plus AI-output safety validation. Deep penetration audits scoped on request.</p>
+            <a class="card-cta" href="#contact">Get a quote →</a>
+          </article>
+          <article class="card">
+            <div class="card-icon">UAT</div>
+            <h3>UX, Usability &amp; UAT</h3>
+            <p>User acceptance testing facilitation, UX friction audits, and usability evaluation — validating the product works for real users, not just specs.</p>
+            <a class="card-cta" href="#contact">Get a quote →</a>
+          </article>
+          <article class="card">
+            <div class="card-icon">ACC</div>
+            <h3>Accessibility &amp; Compatibility</h3>
+            <p>Cross-browser/device validation and accessibility testing (WCAG) so your product works for everyone, everywhere.</p>
+            <a class="card-cta" href="#contact">Get a quote →</a>
+          </article>
+        </div>
+      </div>
+
+      <div class="service-group">
+        <h3 class="group-title">Automation &amp; Engineering</h3>
+        <p class="group-sub">The systems that make testing fast, repeatable, and self-running.</p>
+        <div class="cards">
+          <article class="card">
+            <div class="card-icon">FW</div>
+            <h3>Automation Framework Setup</h3>
+            <p>End-to-end browser and API automation frameworks with BDD, data-driven tests, retry logic, and reporting. Modular, documented, yours to extend.</p>
+            <a class="card-cta" href="#contact">Get a quote →</a>
+          </article>
+          <article class="card">
+            <div class="card-icon">CI</div>
+            <h3>CI/CD QA Pipelines</h3>
+            <p>Wire automated tests into your pipeline so regression runs on every PR automatically — quality gates that block bad releases.</p>
+            <a class="card-cta" href="#contact">Get a quote →</a>
+          </article>
+          <article class="card">
+            <div class="card-icon">TOOL</div>
+            <h3>Internal Tools &amp; Scripts</h3>
+            <p>Automation for the boring stuff — data pipelines, report generation, API integrations, and custom QA tooling built for your workflow.</p>
+            <a class="card-cta" href="#contact">Get a quote →</a>
+          </article>
+        </div>
+      </div>
+
+      <div class="service-group">
+        <h3 class="group-title">Engagement Models</h3>
+        <p class="group-sub">How we work with you — project, audit, or ongoing partnership.</p>
+        <div class="cards">
+          <article class="card card-feature">
+            <div class="card-icon">RET</div>
+            <h3>Monthly Retainer</h3>
+            <p>Your embedded QA team — ongoing coverage across every testing type, maintenance, and new-feature support. Scale up or down anytime.</p>
+            <a class="card-cta" href="#contact">Get a quote →</a>
+          </article>
+          <article class="card">
+            <div class="card-icon">AUD</div>
+            <h3>Free QA Audit → Paid Roadmap</h3>
+            <p>Start with a free 30-min audit call. We map your coverage gaps and hand you a prioritized testing roadmap — then a fixed-price plan.</p>
+            <a class="card-cta" href="#contact">Book free audit →</a>
+          </article>
+          <article class="card">
+            <div class="card-icon">CON</div>
+            <h3>QA Consulting &amp; Strategy</h3>
+            <p>Testing strategy, tool selection, coverage planning, and process design — expert guidance whether or not we execute the work.</p>
+            <a class="card-cta" href="#contact">Get a quote →</a>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <p class="eyebrow">Why we're different</p>
+      <h2>The AutoMatrix Delivery Framework</h2>
+      <p class="section-sub">Most agencies sell hours. We sell a system. Our proprietary framework encodes enterprise-grade automation patterns and AI-assisted generation — so your project starts at 70% done, not 0%.</p>
+      <div class="steps">
+        <div class="step"><span class="step-num">1</span><h3>Discover</h3><p>We map your workflows, stack, and risk areas — then define exactly what "done" looks like before a line of code is written.</p></div>
+        <div class="step"><span class="step-num">2</span><h3>Generate</h3><p>Our AI-assisted pipeline converts requirements into structured test cases, automation scripts, and workflow logic — in hours, not weeks.</p></div>
+        <div class="step"><span class="step-num">3</span><h3>Automate</h3><p>Everything is wired into your CI/CD with quality gates, reporting, and self-healing retries. It runs itself after handover.</p></div>
+        <div class="step"><span class="step-num">4</span><h3>Hand over</h3><p>You get documented code, a walkthrough, and optional ongoing coverage — owned entirely by you, no lock-in.</p></div>
+      </div>
+      <div class="framework-note">
+        <p><strong>The result:</strong> what takes a traditional agency 6–8 weeks, our framework delivers in 2–4 — with the same enterprise-grade quality our team built inside a Fortune 500 security company.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <p class="eyebrow">The difference</p>
+      <h2>AutoMatrix vs a traditional agency</h2>
+      <div class="compare">
+        <div class="compare-head"><span></span><span class="compare-us">AutoMatrix</span><span>Typical agency</span></div>
+        <div class="compare-row"><span>Delivery time</span><span class="compare-us">2–4 weeks</span><span>6–12 weeks</span></div>
+        <div class="compare-row"><span>Pricing</span><span class="compare-us">Fixed, quoted upfront</span><span>Hourly / open-ended</span></div>
+        <div class="compare-row"><span>Quality</span><span class="compare-us">AI-assisted + enterprise patterns</span><span>Varies by who's assigned</span></div>
+        <div class="compare-row"><span>Communication</span><span class="compare-us">One point of contact, weekly demos</span><span>Account managers &amp; handoffs</span></div>
+        <div class="compare-row"><span>Lock-in</span><span class="compare-us">Zero — you own everything</span><span>Often proprietary tooling</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="work" class="section section-alt">
+    <div class="container">
+      <p class="eyebrow">Case studies</p>
+      <h2>Real results, real metrics</h2>
+      <p class="section-sub">Anonymized enterprise projects delivered by our team — filter by what matters to you.</p>
+
+      <div class="filter-bar" id="case-filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="ai">AI &amp; LLM</button>
+        <button class="filter-btn" data-filter="automation">Test Automation</button>
+        <button class="filter-btn" data-filter="cloud">Cloud &amp; Infrastructure</button>
+        <button class="filter-btn" data-filter="web">Web &amp; SaaS</button>
+      </div>
+
+      <div class="cards" id="case-grid">
+        <article class="card card-wide" data-cat="ai automation">
+          <div class="badge-row"><span class="badge">AI &amp; LLM</span><span class="badge badge-alt">Enterprise Security</span></div>
+          <h3>When Test Cases Write Themselves: An Agentic AI QA Pipeline</h3>
+          <div class="cs-row"><span class="cs-label">Problem</span><p>Manual regression across Linux, AWS &amp; Kubernetes took days per release; test cases were written by hand from Jira tickets.</p></div>
+          <div class="cs-row"><span class="cs-label">Solution</span><p>Multi-agent AI system: Jira ticket → structured test cases → automation scripts → orchestrated regression runs, with prompt frameworks for reliable output.</p></div>
+          <ul class="metrics">
+            <li><strong>90%</strong> reduction in manual regression effort</li>
+            <li><strong>70%</strong> gain in test creation &amp; execution productivity</li>
+            <li><strong>40–45%</strong> improvement in AI-generated test accuracy</li>
+          </ul>
+        </article>
+        <article class="card card-wide" data-cat="automation web">
+          <div class="badge-row"><span class="badge">Test Automation</span><span class="badge badge-alt">SaaS</span></div>
+          <h3>From Flaky to Firm: A Regression Framework the Whole Team Trusted</h3>
+          <div class="cs-row"><span class="cs-label">Problem</span><p>Fragmented, flaky automation with duplicated code — slow to extend and painful to maintain across PR-based CI/CD.</p></div>
+          <div class="cs-row"><span class="cs-label">Solution</span><p>Data-driven browser automation framework with CI integration, custom QA tooling, and checkpoint/resume for long-running suites.</p></div>
+          <ul class="metrics">
+            <li><strong>60%</strong> reduction in code duplication</li>
+            <li><strong>55%</strong> less time on flaky-test recovery</li>
+            <li>Modular architecture adopted as team standard</li>
+          </ul>
+        </article>
+        <article class="card card-wide" data-cat="cloud automation">
+          <div class="badge-row"><span class="badge">Cloud &amp; Infrastructure</span><span class="badge badge-alt">DevOps</span></div>
+          <h3>Validating the Cloud Itself: AWS &amp; Kubernetes Automation</h3>
+          <div class="cs-row"><span class="cs-label">Problem</span><p>Repetitive manual validation of OS infrastructure across AWS and Kubernetes clusters consumed significant operational time.</p></div>
+          <div class="cs-row"><span class="cs-label">Solution</span><p>Python-based automation for infrastructure validation across distributed cloud environments, integrated into existing CI/CD.</p></div>
+          <ul class="metrics">
+            <li><strong>55%</strong> reduction in repetitive operational validation</li>
+            <li><strong>40%</strong> improvement in execution stability</li>
+          </ul>
+        </article>
+        <article class="card card-wide" data-cat="ai web">
+          <div class="badge-row"><span class="badge">AI &amp; LLM</span><span class="badge badge-alt">Internal Tools</span></div>
+          <h3>Beyond Testing: AI Workflows That Run Themselves</h3>
+          <div class="cs-row"><span class="cs-label">Problem</span><p>Engineering teams drowning in documentation lookup, ticket triage, and repetitive pipeline tasks that AI could handle.</p></div>
+          <div class="cs-row"><span class="cs-label">Solution</span><p>RAG pipelines over technical docs, multi-agent orchestration for ticket→test→execute flows, and AI-assisted tooling for daily engineering work.</p></div>
+          <ul class="metrics">
+            <li><strong>RAG</strong> pipelines over internal documentation</li>
+            <li>Multi-agent workflows for ticket-to-execution</li>
+            <li>AI-assisted quality engineering practices adopted team-wide</li>
+          </ul>
+        </article>
+      </div>
+      <p class="no-results" id="no-results" hidden>No case studies in this category yet — <a href="#contact">ask us about a similar project →</a></p>
+    </div>
+  </section>
+
+  <section class="section industries">
+    <div class="container">
+      <p class="eyebrow">Who we work with</p>
+      <div class="industry-chips">
+        <span>SaaS &amp; Web Apps</span><span>Fintech</span><span>Healthcare</span>
+        <span>E-commerce</span><span>AI Startups</span><span>Cybersecurity</span>
+        <span>DevTools</span><span>Marketplaces</span><span>EdTech</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="process" class="section">
+    <div class="container">
+      <p class="eyebrow">How it works</p>
+      <h2>Simple process, no surprises</h2>
+      <div class="steps">
+        <div class="step"><span class="step-num">1</span><h3>Discovery call</h3><p>Free 30-min call. We learn your product, stack, and testing pain points.</p></div>
+        <div class="step"><span class="step-num">2</span><h3>Fixed proposal</h3><p>You get a clear scope, timeline, and price — no hourly ambiguity.</p></div>
+        <div class="step"><span class="step-num">3</span><h3>We build it</h3><p>Weekly demos. You see working software, not status reports.</p></div>
+        <div class="step"><span class="step-num">4</span><h3>Handover + retainer</h3><p>Documented code, knowledge transfer, optional monthly maintenance.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cost-banner">
+    <div class="container cost-inner">
+      <div class="cost-col">
+        <h3>In-house QA hire</h3>
+        <ul>
+          <li>$80k–120k+ salary per year</li>
+          <li>Benefits, equipment, notice period</li>
+          <li>One skill set — you still need everything else</li>
+          <li>Fixed cost whether releases happen or not</li>
+        </ul>
+      </div>
+      <div class="cost-col cost-us">
+        <h3>AutoMatrix retainer</h3>
+        <ul>
+          <li>Every type of testing, one team</li>
+          <li>Scale up or down anytime</li>
+          <li>AI-augmented speed — 2–4 week delivery</li>
+          <li>Pay only for the coverage you need</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="engagement" class="section section-alt">
+    <div class="container">
+      <p class="eyebrow">Engagement</p>
+      <h2>Ways to work with us</h2>
+      <p class="section-sub">Every project is quoted after a scoping call — because the right solution depends on your stack, not a price list.</p>
+      <div class="pricing-grid">
+        <div class="price-card">
+          <h3>Fixed-Price Project</h3>
+          <p class="amount">Scoped &amp; quoted</p>
+          <ul><li>Defined scope &amp; timeline</li><li>Milestone-based delivery</li><li>You approve before we build</li><li>Full documentation &amp; handover</li></ul>
+        </div>
+        <div class="price-card price-card-feature">
+          <h3>Monthly Retainer</h3>
+          <p class="amount">Your embedded team</p>
+          <ul><li>Ongoing test coverage &amp; maintenance</li><li>New feature support each sprint</li><li>Priority turnaround</li><li>Cancel anytime with 30 days notice</li></ul>
+        </div>
+        <div class="price-card">
+          <h3>Free QA Audit</h3>
+          <p class="amount">Zero cost</p>
+          <ul><li>30-min discovery call</li><li>Coverage gap analysis</li><li>Prioritized automation roadmap</li><li>Fixed-price implementation plan</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container faq-wrap">
+      <p class="eyebrow">Questions</p>
+      <h2>Frequently asked</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>How fast can you actually deliver?</summary>
+          <p>Most projects ship in 2–4 weeks thanks to our AI delivery framework. During the scoping call we'll give you a specific date — and weekly demos so you see progress, not promises.</p>
+        </details>
+        <details class="faq-item">
+          <summary>We have no existing tests. Can you start from zero?</summary>
+          <p>Absolutely — most of our clients start with zero automation. We'll begin with a free audit, identify the highest-risk flows, and build coverage incrementally so you see value from week one.</p>
+        </details>
+        <details class="faq-item">
+          <summary>How does pricing work?</summary>
+          <p>Fixed price, agreed before we start — no hourly billing surprises. You approve the scope and cost upfront, and payments are milestone-based so you only pay as deliverables land.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Will you need access to our systems?</summary>
+          <p>Only what's required — typically a staging environment and repo access. We sign NDAs on request, work in your existing tools, and hand over everything at the end. Zero lock-in.</p>
+        </details>
+        <details class="faq-item">
+          <summary>What if the work isn't what we expected?</summary>
+          <p>You see working software in weekly demos and approve each milestone before payment. If something's off, we fix it before you pay for it — that's the point of milestone-based delivery.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Do you work with our timezone?</summary>
+          <p>Yes — we're based in India (IST) with overlap hours for US/Europe clients, and async-first communication via Slack, email, or your preferred tool.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="container cta-inner">
+      <h2>Ready to ship faster?</h2>
+      <p>Start with a free QA audit — or tell us what you're building and we'll reply within 24 hours with a clear scope and fixed price.</p>
+      <a href="#contact" class="btn btn-primary">Request a Free Quote</a>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <div class="container contact-wrap">
+      <div class="contact-info">
+        <p class="eyebrow">Get a quote</p>
+        <h2>Tell us what you need.<br />We'll scope it and price it.</h2>
+        <p class="section-sub">Fill in the form and we'll get back to you within 24 hours with a clear scope, timeline, and fixed price. No obligation, no jargon.</p>
+        <div class="contact-points">
+          <div><strong>Response time</strong><span>Within 24 hours</span></div>
+          <div><strong>Pricing</strong><span>Fixed-scope, milestone-based</span></div>
+          <div><strong>Engagement</strong><span>Project or monthly retainer</span></div>
+        </div>
+      </div>
+      <form id="contact-form" class="contact-form" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="f-name">Your name *</label>
+            <input id="f-name" name="name" type="text" required placeholder="Jane Doe" />
+          </div>
+          <div class="form-group">
+            <label for="f-email">Work email *</label>
+            <input id="f-email" name="email" type="email" required placeholder="jane@company.com" />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="f-company">Company</label>
+            <input id="f-company" name="company" type="text" placeholder="Company name" />
+          </div>
+          <div class="form-group">
+            <label for="f-budget">Budget range</label>
+            <select id="f-budget" name="budget">
+              <option value="">Select…</option>
+              <option>Under $500</option>
+              <option>$500 – $2,000</option>
+              <option>$2,000 – $5,000</option>
+              <option>$5,000+</option>
+              <option>Monthly retainer</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="f-service">What do you need? *</label>
+          <select id="f-service" name="service" required>
+            <option value="">Select a service…</option>
+            <option>AI / LLM system testing</option>
+            <option>Web &amp; frontend app testing</option>
+            <option>Microservices &amp; API testing</option>
+            <option>Monolith / legacy system testing</option>
+            <option>Cloud &amp; infrastructure testing</option>
+            <option>Manual &amp; functional testing</option>
+            <option>Regression &amp; E2E testing</option>
+            <option>Performance &amp; load testing</option>
+            <option>Security &amp; penetration testing</option>
+            <option>UX, usability &amp; UAT</option>
+            <option>Accessibility &amp; compatibility</option>
+            <option>Test automation framework setup</option>
+            <option>AI test case generation</option>
+            <option>CI/CD QA pipeline</option>
+            <option>AI QA agent deployment</option>
+            <option>Internal tools / scripts</option>
+            <option>QA consulting &amp; strategy</option>
+            <option>Free QA audit</option>
+            <option>Monthly retainer</option>
+            <option>Not sure — help me figure it out</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="f-details">Project details *</label>
+          <textarea id="f-details" name="details" required rows="5"
+            placeholder="Tell us about your product, tech stack, current testing setup, and what you want to achieve. Links welcome."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Request a Quote →</button>
+        <p class="form-note">Your details go straight to our team inbox. We never share or spam.</p>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> <span id="agency-name"></span></span>
+      <span>AI Automation Testing Agency · <span id="loc"></span></span>
+    </div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
